@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3-ADM</title>
+  </head>
+  <body>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="java-script" href="script.js"/>
+    <!-- CABEÇALHO -->
+    <hearder>
+      <h2>3° ADM</h2>
+
+      <nav>
+        <a href="#inicio">Início</a>
+        <a href="#turma">Nossa Turma</a>
+        <a href="#bazar">Bazar</a>
+        <a href="#encomendas">Encomendas</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </hearder>
+    <main>
+      <section id="inicio">
+        <p>Colégio Estadual 1° Centenário</p>
+        <h1>Criando hoje, moldando o amanhã!</h1>
+        <p>
+          Somos o 3°-ADM, transformamos ideias em projetos e momentos em
+          histórias.
+        </p>
+        <a href="#turma">Conheça nossa turma</a>
+      </section>
+      <!--NOSSA TURMA-->
+      <section id="turma">
+        <h2>Quem somos nós?</h2>
+        <p>
+          Somos uma turma com diferentes ideias, talentos e objetivos, unidos
+          pelo aprendizado e pela vontade de contruir juntos
+        </p>
+        <br />
+
+        <p>
+          Uma equipe dedicada e comprometida com o aprendizado e o
+          desenvolvimento pessoal e profissional.
+        </p>
+      </section>
+
+      <!--SEÇÃO DO BAZAR-->
+      <section id="bazar">
+        <p>PROJETOS E EMPREENDEDORISMO</p>
+        <h2>OrcaShop - Nosso Bazar</h2>
+        <p>
+          Uma iniciativa idealizada pela Pedagoga Heloísa e pela Professora
+          Rozenilda, nossa coordenadora de curso, com a participação da
+          Professora Rosângela, que nos ensinou grande parte do que sabemos
+          sobre Administração e vem contribuindo para o nosso aprendizado e
+          desenvolvimento ao longo dessa trajetória.
+        </p>
+        <br />
+        <h3>Nossa Trajetória</h3>
+        <p>
+          O OrcaShop surgiu como um projeto de empreendedorismo, com o objetivo
+          de desenvolver habilidades empreendedoras e proporcionar experiências
+          práticas aos alunos do 3° ADM. Através desse bazar, conseguimos
+          aplicar os conhecimentos adquiridos em sala de aula, desde a gestão
+          financeira até o atendimento ao cliente, fortalecendo nossa formação
+          acadêmica e profissional.<br />
+        </p>
+        <h3>Próxima Edição</h3>
+        <p>Sem data prevista</p>
+      </section>
+      <!--SEÇÃO DE ENCOMENDAS-->
+      <section id="encomendas">
+        <p>FAÇA SEU PEDIDO!</p>
+        <h2>Encomendas</h2>
+        <p>
+          Quer um intervalo com mais sabor?<br />
+          Faça sua encomenda conosco! Entre em contato com a nossa equipe para
+          solicitar seu pedido e garantir que você tenha uma experiência
+          deliciosa durante o intervalo. Estamos prontos para atender suas
+          necessidades e tornar seu momento ainda mais special.
+        </p>
+        <form id="encomenda-form">
+        <!--CAMPO WHATSAPP-->
+        <div class="campo">
+          <label for="whattsapp">WhatsApp :</label>
+          <input type="text" id="whattsapp" placeholder="Seu WhatsApp" />
+        </div>
+        <!--CAMPO NOME/TURMA-->
+        <div class="campo">
+          <label for="Turma e nome">Turma e nome:</label>
+          <input
+            type="text"
+            id="Turma e nome"
+            placeholder="Ex: 6°A, 7°B..."
+            required
+          />
+        </div>
+
+        <!--ESCOLHA O SALGADO-->
+        <div class="campo">
+          <label for="salgado">Escolha o salgado:</label>
+          <select id="salgado" required>
+            <option value="dogão">Dogão</option>
+            <option value="coxinha">Coxinha</option>
+          </select>
+        </div>
+        <!--QUANTIDADE-->
+        <div class="campo">
+          <label for="quantidade">Quantidade:</label>
+          <input
+            type="number"
+            id="quantidade"
+            placeholder="Digite a quantidade desejada"
+            required
+          />
+        </form>
+          </div>
+        </div>
+        <button type="submit">
+          enviar minha encomenda!
+        </button>
+        <!--PRIMEIRO PRODUTO-->
+        <div class="produto">
+          <h3>dogão</h3>
+
+          <p>Delicioso pastel recheado com ingredientes frescos e saborosos.</p>
+          <span> R$7,50</span>
+          <a
+            href="https://wa.me/5541992339207?text=Olá! Gostaria de comprar um dogão."
+            target="_blank"
+            rel="noopener noreferrer"
+            >Faça seu pedido</a
+          >
+
+        </div>
+        <!--SEGUNDO PRODUTO-->
+        <div class="produto">
+          <h3>coxinha</h3>
+          <p>
+            Tradicional coxinha de frango, crocante por fora e macia por dentro.
+          </p>
+          <span> R$5,00</span>
+          <a
+            href="https://wa.me/5541992339207?text=Olá! Gostaria de comprar um coxinha."
+            target="_blank"
+            rel="noopener noreferrer"
+            >Faça seu pedido</a
+          >
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
